@@ -1,0 +1,162 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='264' height='1332' viewBox='0 0 264 1332'>
+<style>text{font-family:sans-serif}</style>
+<rect x='0' y='0' width='264' height='1332' fill='white' />
+<text x='132.0' y='28' text-anchor='middle' font-size='16'>Prime Frequencies</text>
+<text x='132.0' y='44' text-anchor='middle' font-size='12' fill='#444'>(Missing Values Highlighted)</text>
+<text x='46' y='72' text-anchor='start' font-size='12' fill='#555'>prime</text>
+<text x='234' y='72' text-anchor='end' font-size='12' fill='#555'>freq</text>
+<line x1='40' y1='84' x2='240' y2='84' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='108' x2='240' y2='108' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='132' x2='240' y2='132' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='156' x2='240' y2='156' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='180' x2='240' y2='180' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='204' x2='240' y2='204' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='228' x2='240' y2='228' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='252' x2='240' y2='252' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='276' x2='240' y2='276' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='300' x2='240' y2='300' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='324' x2='240' y2='324' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='348' x2='240' y2='348' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='372' x2='240' y2='372' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='396' x2='240' y2='396' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='420' x2='240' y2='420' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='444' x2='240' y2='444' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='468' x2='240' y2='468' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='492' x2='240' y2='492' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='516' x2='240' y2='516' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='540' x2='240' y2='540' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='564' x2='240' y2='564' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='588' x2='240' y2='588' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='612' x2='240' y2='612' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='636' x2='240' y2='636' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='660' x2='240' y2='660' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='684' x2='240' y2='684' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='708' x2='240' y2='708' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='732' x2='240' y2='732' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='756' x2='240' y2='756' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='780' x2='240' y2='780' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='804' x2='240' y2='804' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='828' x2='240' y2='828' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='852' x2='240' y2='852' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='876' x2='240' y2='876' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='900' x2='240' y2='900' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='924' x2='240' y2='924' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='948' x2='240' y2='948' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='972' x2='240' y2='972' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='996' x2='240' y2='996' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1020' x2='240' y2='1020' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1044' x2='240' y2='1044' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1068' x2='240' y2='1068' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1092' x2='240' y2='1092' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1116' x2='240' y2='1116' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1140' x2='240' y2='1140' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1164' x2='240' y2='1164' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1188' x2='240' y2='1188' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1212' x2='240' y2='1212' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1236' x2='240' y2='1236' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='1260' x2='240' y2='1260' stroke='#efefef' stroke-width='1' />
+<line x1='40' y1='84' x2='40' y2='1284' stroke='#f3f3f3' stroke-width='1' />
+<line x1='160' y1='84' x2='160' y2='1284' stroke='#f3f3f3' stroke-width='1' />
+<line x1='240' y1='84' x2='240' y2='1284' stroke='#f3f3f3' stroke-width='1' />
+<text x='46' y='100' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2</text>
+<text x='210' y='100' text-anchor='end' font-size='13' fill='#444'>7</text>
+<text x='46' y='124' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3</text>
+<text x='210' y='124' text-anchor='end' font-size='13' fill='#444'>1</text>
+<text x='46' y='148' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>11</text>
+<text x='210' y='148' text-anchor='end' font-size='13' fill='#444'>2</text>
+<text x='46' y='172' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>13</text>
+<text x='210' y='172' text-anchor='end' font-size='13' fill='#444'>6</text>
+<text x='46' y='196' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>23</text>
+<text x='210' y='196' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='220' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>31</text>
+<text x='210' y='220' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='244' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>101</text>
+<text x='210' y='244' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='268' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>103</text>
+<text x='210' y='268' text-anchor='end' font-size='13' fill='#444'>5</text>
+<text x='46' y='292' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>113</text>
+<text x='210' y='292' text-anchor='end' font-size='13' fill='#444'>2</text>
+<text x='46' y='316' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>131</text>
+<text x='210' y='316' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='340' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>211</text>
+<text x='210' y='340' text-anchor='end' font-size='13' fill='#444'>7</text>
+<text x='46' y='364' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>223</text>
+<text x='210' y='364' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='388' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>233</text>
+<text x='210' y='388' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='412' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>311</text>
+<text x='210' y='412' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='436' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>313</text>
+<text x='210' y='436' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='460' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>331</text>
+<text x='210' y='460' text-anchor='end' font-size='13' fill='#444'>2</text>
+<text x='46' y='484' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1013</text>
+<text x='210' y='484' text-anchor='end' font-size='13' fill='#444'>5</text>
+<text x='46' y='508' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1021</text>
+<text x='210' y='508' text-anchor='end' font-size='13' fill='#444'>7</text>
+<text x='46' y='532' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1031</text>
+<text x='210' y='532' text-anchor='end' font-size='13' fill='#444'>6</text>
+<rect x='41' y='542' width='198' height='20' rx='4' ry='4' fill='#ffe8e8' stroke='#8b0000' stroke-width='2' />
+<text x='46' y='556' text-anchor='start' font-size='13' fill='#8b0000' font-weight='bold'>1033</text>
+<text x='210' y='556' text-anchor='end' font-size='13' fill='#8b0000'>0</text>
+<text x='46' y='580' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1103</text>
+<text x='210' y='580' text-anchor='end' font-size='13' fill='#444'>1</text>
+<text x='46' y='604' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1123</text>
+<text x='210' y='604' text-anchor='end' font-size='13' fill='#444'>2</text>
+<text x='46' y='628' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1201</text>
+<text x='210' y='628' text-anchor='end' font-size='13' fill='#444'>7</text>
+<text x='46' y='652' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1213</text>
+<text x='210' y='652' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='676' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1223</text>
+<text x='210' y='676' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='700' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1231</text>
+<text x='210' y='700' text-anchor='end' font-size='13' fill='#444'>5</text>
+<text x='46' y='724' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1301</text>
+<text x='210' y='724' text-anchor='end' font-size='13' fill='#444'>6</text>
+<text x='46' y='748' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1303</text>
+<text x='210' y='748' text-anchor='end' font-size='13' fill='#444'>7</text>
+<text x='46' y='772' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>1321</text>
+<text x='210' y='772' text-anchor='end' font-size='13' fill='#444'>5</text>
+<text x='46' y='796' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2003</text>
+<text x='210' y='796' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='820' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2011</text>
+<text x='210' y='820' text-anchor='end' font-size='13' fill='#444'>5</text>
+<text x='46' y='844' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2111</text>
+<text x='210' y='844' text-anchor='end' font-size='13' fill='#444'>7</text>
+<text x='46' y='868' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2113</text>
+<text x='210' y='868' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='892' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2131</text>
+<text x='210' y='892' text-anchor='end' font-size='13' fill='#444'>5</text>
+<text x='46' y='916' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2203</text>
+<text x='210' y='916' text-anchor='end' font-size='13' fill='#444'>4</text>
+<rect x='41' y='926' width='198' height='20' rx='4' ry='4' fill='#ffe8e8' stroke='#8b0000' stroke-width='2' />
+<text x='46' y='940' text-anchor='start' font-size='13' fill='#8b0000' font-weight='bold'>2213</text>
+<text x='210' y='940' text-anchor='end' font-size='13' fill='#8b0000'>0</text>
+<text x='46' y='964' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2221</text>
+<text x='210' y='964' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='988' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2311</text>
+<text x='210' y='988' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='1012' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>2333</text>
+<text x='210' y='1012' text-anchor='end' font-size='13' fill='#444'>2</text>
+<text x='46' y='1036' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3001</text>
+<text x='210' y='1036' text-anchor='end' font-size='13' fill='#444'>10</text>
+<text x='46' y='1060' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3011</text>
+<text x='210' y='1060' text-anchor='end' font-size='13' fill='#444'>1</text>
+<text x='46' y='1084' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3023</text>
+<text x='210' y='1084' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='1108' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3121</text>
+<text x='210' y='1108' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='1132' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3203</text>
+<text x='210' y='1132' text-anchor='end' font-size='13' fill='#444'>3</text>
+<text x='46' y='1156' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3221</text>
+<text x='210' y='1156' text-anchor='end' font-size='13' fill='#444'>4</text>
+<rect x='41' y='1166' width='198' height='20' rx='4' ry='4' fill='#ffe8e8' stroke='#8b0000' stroke-width='2' />
+<text x='46' y='1180' text-anchor='start' font-size='13' fill='#8b0000' font-weight='bold'>3301</text>
+<text x='210' y='1180' text-anchor='end' font-size='13' fill='#8b0000'>0</text>
+<text x='46' y='1204' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3313</text>
+<text x='210' y='1204' text-anchor='end' font-size='13' fill='#444'>1</text>
+<text x='46' y='1228' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3323</text>
+<text x='210' y='1228' text-anchor='end' font-size='13' fill='#444'>4</text>
+<text x='46' y='1252' text-anchor='start' font-size='13' fill='#000' font-weight='bold'>3331</text>
+<text x='210' y='1252' text-anchor='end' font-size='13' fill='#444'>4</text>
+</svg>
